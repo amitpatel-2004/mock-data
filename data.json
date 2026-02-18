@@ -1,0 +1,246 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Restaurant Booking App",
+      "techStack": "React & Bootstrap",
+      "sales": 70
+    },
+    {
+      "id": 2,
+      "title": "UI Kit",
+      "techStack": "React & Bootstrap",
+      "sales": 54
+    },
+    {
+      "id": 3,
+      "title": "Design System Pro",
+      "techStack": "Bootstrap Framework",
+      "sales": 47
+    },
+    {
+      "id": 4,
+      "title": "Dashboard",
+      "techStack": "Tailwind, React",
+      "sales": 43
+    },
+    {
+      "id": 5,
+      "title": "Glassmorphism UI",
+      "techStack": "Vue Js, Tailwind",
+      "sales": 38
+    },
+    {
+      "id": 6,
+      "title": "Multipurpose Template",
+      "techStack": "React & Boostrap Framework",
+      "sales": 22
+    }
+  ],
+
+  "users": [
+    {
+      "id": 1,
+      "name": "Neil Sims",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-1.webp",
+      "unreadNotification": 2
+    },
+    {
+      "id": 2,
+      "name": "Bonnie Green",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-2.webp",
+      "unreadNotification": 4
+    },
+    {
+      "id": 3,
+      "name": "Micheal Gough",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-3.webp",
+      "unreadNotification": 0
+    },
+    {
+      "id": 1,
+      "name": "Thomas Lean",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-4.webp",
+      "unreadNotification": 2
+    },
+    {
+      "id": 2,
+      "name": "Lana Byrd",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-5.webp",
+      "unreadNotification": 4
+    },
+    {
+      "id": 3,
+      "name": "Karen Nelson",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-6.webp",
+      "unreadNotification": 0
+    }
+  ],
+
+  "gallery": [
+    {
+      "img": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158",
+      "title": "Tech"
+    },
+    {
+      "img": "https://images.unsplash.com/photo-1655393001768-d946c97d6fd1",
+      "title": "Camera"
+    },
+    {
+      "img": "https://images.unsplash.com/photo-1612690669207-fed642192c40",
+      "title": "Drone",
+      "rows": 2,
+      "cols": 1
+    },
+    {
+      "img": "https://images.unsplash.com/photo-1610226595749-b193a1289c79",
+      "title": "Gadget",
+      "cols": 2
+    }
+  ],
+
+  "latest-customers": [
+    {
+      "id": 1,
+      "name": "Neil Sims",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-1.webp",
+      "amount": 367
+    },
+    {
+      "id": 2,
+      "name": "Bonnie Green",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-2.webp",
+      "amount": 67
+    },
+    {
+      "id": 3,
+      "name": "Micheal Gough",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-3.webp",
+      "amount": 3467
+    },
+    {
+      "id": 1,
+      "name": "Thomas Lean",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-4.webp",
+      "amount": 2367
+    },
+    {
+      "id": 2,
+      "name": "Lana Byrd",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-5.webp",
+      "amount": 367
+    },
+    {
+      "id": 3,
+      "name": "Karen Nelson",
+      "email": "email@example.com",
+      "avatarUrl": "/images/avatar-6.webp",
+      "amount": 1367
+    }
+  ],
+
+  "chart-data": [
+    {
+      "sales": 60000,
+      "datetime": "2021-04-23T00:00:00+05:30"
+    },
+    {
+      "sales": 80000,
+      "datetime": "1970-04-02T00:00:00+05:30"
+    },
+    {
+      "sales": 100000,
+      "datetime": "1970-04-03T00:00:00+05:30"
+    },
+    {
+      "sales": 70000,
+      "datetime": "1970-04-04T00:00:00+05:30"
+    },
+    {
+      "sales": 92000,
+      "datetime": "1970-04-05T00:00:00+05:30"
+    },
+    {
+      "sales": 66000,
+      "datetime": "1970-04-06T00:00:00+05:30"
+    },
+    {
+      "sales": 160000,
+      "datetime": "1970-04-07T00:00:00+05:30"
+    },
+    {
+      "sales": 120000,
+      "datetime": "1970-04-08T00:00:00+05:30"
+    }
+  ],
+
+  "transactions": [
+    {
+      "id": 1,
+      "name": "Bonnie Green",
+      "datetime": "2021-04-23T00:00:00+05:30",
+      "amount": 2300,
+      "status": "Completed"
+    },
+    {
+      "id": 2,
+      "name": "Thomas Lean",
+      "datetime": "2021-04-13T00:00:00+05:30",
+      "amount": -670,
+      "status": "Completed"
+    },
+    {
+      "id": 3,
+      "name": "Jese Leos",
+      "datetime": "2021-04-02T00:00:00+05:30",
+      "amount": 234,
+      "status": "Cancelled"
+    },
+    {
+      "id": 4,
+      "name": "Bonnie Green",
+      "datetime": "2021-04-09T00:00:00+05:30",
+      "amount": 5000,
+      "status": "In progress"
+    },
+    {
+      "id": 5,
+      "name": "Jese Leos",
+      "datetime": "2021-04-23T00:00:00+05:30",
+      "amount": 2300,
+      "status": "Completed"
+    },
+    {
+      "id": 6,
+      "name": "Karen Nelson",
+      "datetime": "2021-04-29T00:00:00+05:30",
+      "amount": 280,
+      "status": "In progress"
+    },
+    {
+      "id": 7,
+      "name": "Lana Byrd",
+      "datetime": "2021-04-26T00:00:00+05:30",
+      "amount": -300,
+      "status": "Cancelled"
+    },
+    {
+      "id": 8,
+      "name": "Micheal Gough",
+      "datetime": "2021-04-23T00:00:00+05:30",
+      "amount": 1800,
+      "status": "Completed"
+    }
+  ]
+}
